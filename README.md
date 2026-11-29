@@ -1,4 +1,4 @@
-# StackIt: A Travel Itinerary
+## StackIt: A Travel Itinerary
 
 # Overview
 
